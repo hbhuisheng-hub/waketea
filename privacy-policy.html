@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — WakeTea</title>
+<style>
+  :root {
+    --bg: #0d0a1e;
+    --card: rgba(255, 255, 255, 0.055);
+    --line: rgba(255, 255, 255, 0.10);
+    --ink: #f6eedf;
+    --mut: #b9aecb;
+    --amber: #ffb45c;
+    --rose: #ff8fa8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(900px 600px at 12% -8%, rgba(75, 42, 122, 0.55), transparent 70%),
+      radial-gradient(760px 520px at 92% 108%, rgba(122, 47, 90, 0.45), transparent 70%),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 22px 96px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 34px; }
+  .tile {
+    width: 46px; height: 46px; border-radius: 12px;
+    background: linear-gradient(160deg, #2a1d3f, #1a1230);
+    border: 1px solid var(--line);
+    display: grid; place-items: center; font-size: 22px;
+  }
+  .brand b { font-size: 17px; letter-spacing: 0.2px; }
+  .brand span { display: block; font-size: 11px; letter-spacing: 3px; color: var(--mut); }
+  h1 {
+    font-size: 34px; line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.8px;
+    background: linear-gradient(180deg, #fff, #ffd3a6 62%, #ff8fa8);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .meta { color: var(--mut); font-size: 13px; margin-bottom: 30px; }
+  h2 { font-size: 15px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--amber); margin: 38px 0 10px; }
+  p, li { color: #ded6ea; margin: 0 0 12px; }
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin-bottom: 7px; }
+  .lead {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 20px 22px; margin: 0 0 8px;
+  }
+  .lead p:last-child { margin-bottom: 0; }
+  a { color: var(--rose); text-decoration: none; border-bottom: 1px solid rgba(255, 143, 168, 0.35); }
+  code {
+    font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: rgba(255,255,255,0.07); padding: 2px 6px; border-radius: 6px; color: #ffd9b0;
+  }
+  footer { margin-top: 46px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--mut); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="tile">🍵</div>
+    <div>
+      <b>WakeTea</b>
+      <span>POUR TO WAKE</span>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <div class="meta">Last updated: 27 November 2026</div>
+
+  <div class="lead">
+    <p><b>The short version: nothing leaves your iPhone.</b></p>
+    <p>WakeTea has no account, no server, no analytics and no advertising. Everything the app
+    knows about you is written to a single file inside the app on your device.</p>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>WakeTea is published by <b>Xi'an Xumao Electrical Equipment Co., Ltd.</b> ("we", "us"). For any privacy
+  question, write to <a href="mailto:hbhuisheng@gmail.com">hbhuisheng@gmail.com</a>.</p>
+
+  <h2>2. Information we collect</h2>
+  <p>We collect no personal data. WakeTea contains no account system, no sign-in, no
+  analytics SDK, no crash-reporting SDK, no advertising SDK, and makes no network requests
+  of any kind. The app works fully in airplane mode.</p>
+
+  <h2>3. Information stored on your device</h2>
+  <p>The app keeps a local record so your alarms and progress survive a restart:</p>
+  <ul>
+    <li>Alarm settings — times, labels, on/off state</li>
+    <li>Wake-up history — current streak, best streak, pour durations, spill count</li>
+    <li>Preferences — cup style, difficulty, sound, haptics, volume</li>
+  </ul>
+  <p>This is stored as <code>steep-state.json</code> in the app's private Documents folder.
+  It is never uploaded, shared, or read by us. It exists only on your device and is included
+  in your own iCloud or Finder backup if you have device backups turned on. Deleting the app
+  deletes the file.</p>
+
+  <h2>4. Permissions and why we ask</h2>
+  <ul>
+    <li><b>Notifications</b> — used to deliver your alarms. They are scheduled locally by iOS;
+    there is no push server and no device token is created or sent anywhere.</li>
+    <li><b>Motion &amp; Fitness (device motion)</b> — used only while the pour screen is open,
+    to read how far the phone is tilted. The values are consumed in real time to animate the
+    teapot and are never stored, logged, or transmitted.</li>
+  </ul>
+  <p>WakeTea does not request access to your microphone, camera, photos, contacts, calendar,
+  location, health data, Bluetooth, or the advertising identifier (IDFA).</p>
+
+  <h2>5. Analytics, advertising and tracking</h2>
+  <p>There are none. WakeTea ships no third-party SDKs, does not track you across apps or
+  websites, does not build a profile, and does not sell or share data with anyone.</p>
+
+  <h2>6. Children</h2>
+  <p>WakeTea is not directed to children under 13. Because we collect no data at all, we do
+  not knowingly collect personal information from anyone, including children.</p>
+
+  <h2>7. Your rights (GDPR, UK GDPR, CCPA/CPRA)</h2>
+  <p>You have the right to access, correct, export, or delete personal data held about you.
+  We hold none, so there is nothing for us to disclose or erase. The data on your device is
+  under your control: delete the app, or go to <b>iOS Settings → General → iPhone Storage →
+  WakeTea → Delete App</b>. You can also email us and we will confirm in writing that we hold
+  no data about you.</p>
+
+  <h2>8. Data retention</h2>
+  <p>Local data is kept until you delete the app or remove the app's data. We retain nothing,
+  because we receive nothing.</p>
+
+  <h2>9. International transfers</h2>
+  <p>Not applicable — no data crosses a border, because no data leaves your device.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>If the app's behaviour ever changes, this page is updated and the date at the top moves
+  with it. Material changes will also be noted in the App Store release notes.</p>
+
+  <h2>11. Contact</h2>
+  <p><a href="mailto:hbhuisheng@gmail.com">hbhuisheng@gmail.com</a></p>
+
+  <footer>
+    WakeTea · Privacy Policy · This page contains no cookies, no scripts and no trackers.
+  </footer>
+</div>
+</body>
+</html>

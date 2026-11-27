@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WakeTea — Pour to wake</title>
+<style>
+  :root {
+    --bg: #0d0a1e; --ink: #f6eedf; --mut: #b9aecb;
+    --amber: #ffb45c; --rose: #ff8fa8; --line: rgba(255,255,255,.10);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--ink);
+    background:
+      radial-gradient(900px 620px at 10% -10%, rgba(75,42,122,.6), transparent 70%),
+      radial-gradient(820px 560px at 96% 104%, rgba(122,47,90,.5), transparent 70%),
+      var(--bg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 64px 22px 90px; }
+  .mark { display: flex; align-items: center; gap: 14px; margin-bottom: 44px; }
+  .tile {
+    width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; font-size: 26px;
+    background: linear-gradient(160deg, #2a1d3f, #1a1230); border: 1px solid var(--line);
+  }
+  .mark b { font-size: 18px; }
+  .mark span { display: block; font-size: 11px; letter-spacing: 3.2px; color: var(--mut); }
+  h1 {
+    font-size: clamp(38px, 7vw, 60px); line-height: 1.04; letter-spacing: -1.8px; margin: 0 0 18px;
+    background: linear-gradient(180deg, #fff, #ffd3a6 58%, #ff8fa8);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { font-size: 19px; color: #ded6ea; max-width: 560px; margin: 0 0 34px; }
+  .pill {
+    display: inline-block; padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 700;
+    letter-spacing: .4px; color: #2a1608;
+    background: linear-gradient(180deg, #ffd08a, #ff9f45); margin-bottom: 44px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .cell { background: rgba(255,255,255,.055); border: 1px solid var(--line); border-radius: 18px; padding: 20px 20px 18px; }
+  .cell h3 { margin: 0 0 6px; font-size: 16.5px; }
+  .cell p { margin: 0; font-size: 14.5px; color: #cdc3dd; }
+  .note { margin-top: 34px; font-size: 13.5px; color: var(--mut); }
+  a { color: var(--rose); text-decoration: none; border-bottom: 1px solid rgba(255,143,168,.35); }
+  footer { margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--mut); }
+  footer a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mark">
+    <div class="tile">🍵</div>
+    <div>
+      <b>WakeTea</b>
+      <span>POUR TO WAKE</span>
+    </div>
+  </div>
+
+  <h1>Wake up to tea,<br>not a snooze button.</h1>
+  <p class="sub">A small, quiet iPhone alarm clock. When it rings, you tilt the pot and fill the
+  cup to the line. Nothing else will silence it.</p>
+  <div class="pill">No account · No subscription · No internet</div>
+
+  <div class="grid">
+    <div class="cell">
+      <h3>Pour to dismiss</h3>
+      <p>Tilt the phone to pour. Hit the dashed line and hold steady — overshoot and it spills,
+      undershoot and it asks for more.</p>
+    </div>
+    <div class="cell">
+      <h3>Three difficulty levels</h3>
+      <p>Chill, Normal, Hard. Start gentle, then tighten the band once waking up gets easy.</p>
+    </div>
+    <div class="cell">
+      <h3>Five cups to earn</h3>
+      <p>Each streak milestone unlocks a new piece of tea ware, from a paper cup to porcelain.</p>
+    </div>
+    <div class="cell">
+      <h3>Soft ASMR pouring</h3>
+      <p>Generated water and bell tones, with haptics on overflow and success. Volume is yours.</p>
+    </div>
+    <div class="cell">
+      <h3>Yours alone</h3>
+      <p>Streaks, alarms and history live in the app on your iPhone. No cloud, no account,
+      no analytics, no ads.</p>
+    </div>
+    <div class="cell">
+      <h3>Works offline</h3>
+      <p>Alarms are scheduled by iOS on the device itself. Airplane mode changes nothing.</p>
+    </div>
+  </div>
+
+  <p class="note">Requires iPhone with iOS 17 or later. Portrait only. Built for people who
+  would rather make tea than argue with a snooze button.</p>
+
+  <footer>
+    <a href="support.html">Support</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <div style="margin-top:10px">© 2026 Xi'an Xumao Electrical Equipment Co., Ltd. All rights reserved.</div>
+  </footer>
+</div>
+</body>
+</html>
